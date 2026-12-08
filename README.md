@@ -69,4 +69,4 @@ Airflow pipelines, ML serving layers, LLM/RAG systems, and BI reporting.
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/akhiliny-vijeyagumar) · akhilinyv@gmail.com
+[LinkedIn](https://www.linkedin.com/in/akhiliny-vijeyagumar1208) · akhilinyv@gmail.com
